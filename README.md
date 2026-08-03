@@ -1,5 +1,5 @@
 <p align="center">
-ㅤ<sub><a/> <a href="https://kibun.atabook.org/">新book<a/> ⠀ㅤㅤㅤㅤㅤㅤ<a href="https://rentry.co/c-h">straw ㅤpage<a/>ㅤ
+ㅤ<sub><a/> <a href="https://kibun.atabook.org/">新book<a/> ⠀ㅤㅤㅤㅤㅤㅤ<a href="https://k1bun.straw.page">straw ㅤpage<a/>ㅤ
 <p/>
 <p align="center">
     <img width="400" src="https://i.postimg.cc/brQSdPqk/Untitled1224-20260714141741.png">
