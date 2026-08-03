@@ -1,34 +1,16 @@
-<img src="https://i.postimg.cc/brQSdPqk/Untitled1224-20260714141741.png" alt="1000018165" loading="lazy" style="max-width:100%;height:auto;">
-
-
 <p align="center">
-1231  
-    &nbsp;&nbsp;&nbsp;
-  ×
-  &nbsp;&nbsp;&nbsp;
-  0526
-
-
+ㅤ<sub><a/> <a href="https://kibun.atabook.org/">新book<a/> ⠀ㅤㅤㅤㅤㅤㅤ<a href="https://rentry.co/c-h">straw ㅤpage<a/>ㅤ
+<p/>
 <p align="center">
-  <a href="https://kibun.atabook.org/">a ta</a>
-     &nbsp;&nbsp;&nbsp;
-  &nbsp;&nbsp;&nbsp;
-    &nbsp;&nbsp;&nbsp;
-    &nbsp;&nbsp;&nbsp;
-    &nbsp;&nbsp;&nbsp;
-    &nbsp;&nbsp;&nbsp;
-    &nbsp;&nbsp;&nbsp;
-    &nbsp;&nbsp;&nbsp;
-  안평화  
-    &nbsp;&nbsp;&nbsp;
-  ×
-  &nbsp;&nbsp;&nbsp;
-  주인철
-  &nbsp;&nbsp;&nbsp;
-    &nbsp;&nbsp;&nbsp;
-    &nbsp;&nbsp;&nbsp;
-    &nbsp;&nbsp;&nbsp;
-    &nbsp;&nbsp;&nbsp;
-    &nbsp;&nbsp;&nbsp;
-    &nbsp;&nbsp;&nbsp;
-  <a href="https://k1bun.straw.page">str w</a>
+    <img width="400" src="https://i.postimg.cc/brQSdPqk/Untitled1224-20260714141741.png">
+<p/>
+<p align="center">
+<sub>  안평화ㅤㅤ  ×  ㅤㅤ주인철</sub>
+<p/>
+<p/>
+    
+<div align="center">
+    
+ ![](https://komarev.com/ghpvc/?username=G0DSPEACE&color=000000&label=goverment+dogs)
+    
+<div/>
